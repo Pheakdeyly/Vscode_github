@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "../CSS"
+		},
+		{
+			"path": "../HTML"
+		},
+		{
+			"path": "../Frontend Website"
+		},
+		{
+			"path": "../boostrap"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "boostrap"
+	}
+}
